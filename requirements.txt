@@ -1,0 +1,12 @@
+streamlit
+plotly
+psycopg2-binary
+groq
+python-dotenv
+google-generativeai
+pdfplumber
+PyPDF2
+reportlab
+pyserial
+pandas
+scikit-learn

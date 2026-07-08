@@ -1,0 +1,16 @@
+### Job Description 1 — Strong Match (Python Developer Intern)
+
+We are looking for a Python Developer Intern with knowledge of Python, SQL, PostgreSQL, and web-based application development. The candidate should be familiar with building projects using Streamlit, HTML, CSS, and basic machine learning concepts.
+
+Responsibilities include developing backend logic, database integration, improving UI/UX, and working on AI-based student projects. Knowledge of Arduino, RFID systems, and report generation will be an added advantage.
+
+Preferred Skills:
+
+* Python
+* SQL & PostgreSQL
+* Streamlit
+* HTML, CSS
+* Machine Learning Basics
+* Problem Solving
+* Team Collaboration
+* Academic Project Experience

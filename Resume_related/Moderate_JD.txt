@@ -1,0 +1,15 @@
+### Job Description 2 — Moderate Match (Frontend Web Developer Intern)
+
+We are hiring a Frontend Web Developer Intern who has good knowledge of HTML, CSS, JavaScript, and UI design principles. The candidate should be able to create responsive web interfaces and improve user experience.
+
+Basic understanding of backend systems, Python, and databases is preferred but not mandatory. Experience with academic projects and teamwork will be beneficial.
+
+Preferred Skills:
+
+* HTML
+* CSS
+* JavaScript
+* UI/UX Design
+* Basic Python
+* Communication Skills
+* Team Collaboration

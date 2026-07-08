@@ -1,0 +1,54 @@
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 22px 22px 30px 22px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+.score {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.progress-container {
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    height: 15px;
+    margin-top: 6px;
+}
+
+.progress-bar {
+    height: 15px;
+    border-radius: 8px;
+}
+
+.learn-box {
+    background: #fff8dc;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.learn-btn {
+    background-color: #ff5722;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 14px;
+}
