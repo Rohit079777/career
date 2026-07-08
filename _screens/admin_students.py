@@ -105,13 +105,13 @@ def show():
                     font-weight:600; font-family:'Plus Jakarta Sans',sans-serif;
                     background:{'#d4f5e4' if active else '#fde8e8'};
                     color:{'#1a6e4a' if active else '#b91c1c'};">
-                    {'\u2705 Active' if active else '\U0001f6ab Disabled'}
+                    {"✅ Active" if active else "🚫 Disabled"}
                 </span>
                 <span style="padding:4px 13px; border-radius:20px; font-size:12px;
                     font-weight:600; font-family:'Plus Jakarta Sans',sans-serif;
                     background:{'#dceeff' if rfid else '#f0f0f0'};
                     color:{'#1560a8' if rfid else '#777'};">
-                    {'\U0001f511 RFID Assigned' if rfid else '\U0001f4f5 RFID Not Assigned'}
+                    {"🔑 RFID Assigned" if rfid else "📵 RFID Not Assigned"}
                 </span>
             </div>
 
